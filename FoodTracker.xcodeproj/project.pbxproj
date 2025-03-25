@@ -23,6 +23,7 @@
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		0E19E3AC2D916E170065AE5B /* Models */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Models; sourceTree = "<group>"; };
+		0EBA3A242D92DA5A009F4B6E /* Views */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Views; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,6 +56,7 @@
 		CE75F2072C8B1460001AD0A3 /* FoodTracker */ = {
 			isa = PBXGroup;
 			children = (
+				0EBA3A242D92DA5A009F4B6E /* Views */,
 				0E19E3AC2D916E170065AE5B /* Models */,
 				CE75F2082C8B1460001AD0A3 /* FoodTrackerApp.swift */,
 				CE75F20A2C8B1460001AD0A3 /* ContentView.swift */,
@@ -89,6 +91,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				0E19E3AC2D916E170065AE5B /* Models */,
+				0EBA3A242D92DA5A009F4B6E /* Views */,
 			);
 			name = FoodTracker;
 			productName = FoodTracker;
