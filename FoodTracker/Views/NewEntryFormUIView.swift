@@ -11,12 +11,11 @@ struct NewEntryFormUIView: View {
     @Binding var meals: [Entry]
     @Binding var snacks: [Entry]
     @Binding var drinks: [Entry]
-    @Binding var showSheet: Bool
     
     @State private var title: String = ""
     @State private var calories: String = ""
     @State private var selectedCategory: EntryCategory?
-    
+    @State private var date: Date = Date()
     enum EntryCategory: String, CaseIterable {
         case meal = "Meals"
         case snack = "Snacks"
@@ -25,7 +24,7 @@ struct NewEntryFormUIView: View {
     
     var body: some View {
         Form {
-            Section(header: Text("Eintrag hinzufügen")) {
+        Section(header: Text("Eintrag hinzufügen")) {
                 TextField("Gericht", text: $title)
                 TextField("Kalorien", text: $calories)
                 Picker("Kategorie", selection: $selectedCategory) {
@@ -33,11 +32,10 @@ struct NewEntryFormUIView: View {
                         Text(category.rawValue).tag(category)
                     }
                 }
-                DatePicker("Datum", selection: .constant(Date()))
+                DatePicker("Datum", selection: $date)
             }
             Button{
                 addEntry()
-                showSheet = false
             } label: {
                 Label("Hinzufügen", systemImage: "plus")
             }
@@ -59,5 +57,6 @@ struct NewEntryFormUIView: View {
         title = ""
         calories = ""
         self.selectedCategory = nil
+        date = Date()
     }
 }
